@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>OhhIdeaX MVP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <nav class="sidebar">
+            <h2>OhhIdeaX</h2>
+            <button onclick="showSection('dashboard')">🏠 Dashboard</button>
+            <button onclick="showSection('tasks')">✅ My Tasks</button>
+            <button onclick="showSection('classes')">🎥 Master Classes</button>
+            <button onclick="showSection('community')">👥 Community</button>
+        </nav>
+
+        <main id="content">
+            <h1>Welcome, Intern!</h1>
+            <p>Select a section from the sidebar to start.</p>
+        </main>
+    </div>
+
+    <div id="ai-bot" onclick="alert('AI: How can I help you today?')">🤖 Ask AI</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
